@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+  }
+}
+
+@layer components {
+  .rprt-logo {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #2a2a2a;
+    position: relative;
+  }
+  
+  .rprt-logo::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -8px;
+    width: 8px;
+    height: 8px;
+    background-color: #c41e3a;
+    border-radius: 50%;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
